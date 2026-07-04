@@ -1,22 +1,22 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import LoginPage from "../views/LoginPage";
-import BookPage from "../views/BookPage";
+import LoginPageRHF from "../views/LoginPageRHF";
+import BookPageRHF from "../views/BookPageRHF";
 
 function AppRoutes() {
   return (
     <BrowserRouter>
       <Routes>
 
-        <Route
+      <Route
           path="/"
-          element={<LoginPage />}
-        />
+          element={<LoginPageRHF />}
+      />
 
-        <Route
+      <Route
           path="/books"
-          element={<BookPage />}
-        />
+          element={<BookPageRHF />}
+      />
 
       </Routes>
     </BrowserRouter>
